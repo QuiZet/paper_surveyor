@@ -1,0 +1,93 @@
+{
+  "profile_id": "cv_research_2024",
+  "name": "Computer Vision Research",
+  "description": "Focus on object detection, segmentation, vision transformers, and multimodal learning",
+  "created_date": "2024-01-01",
+  "last_modified": "2024-01-01",
+  "active": true,
+  
+  "keywords": {
+    "primary": [
+      "computer vision",
+      "object detection",
+      "image segmentation",
+      "vision transformer",
+      "CLIP",
+      "visual recognition"
+    ],
+    "secondary": [
+      "feature extraction",
+      "image classification",
+      "video understanding",
+      "3D vision",
+      "neural radiance fields",
+      "self-supervised vision"
+    ],
+    "synonyms": {
+      "computer vision": ["CV", "vision"],
+      "vision transformer": ["ViT", "visual transformer"],
+      "object detection": ["object recognition", "detection"]
+    }
+  },
+  
+  "exclusions": {
+    "keywords": ["pure NLP", "audio only", "time series only"],
+    "authors": [],
+    "institutions": [],
+    "notes": "Exclude papers without visual components"
+  },
+  
+  "scoring_weights": {
+    "title_match": 0.30,
+    "abstract_match": 0.40,
+    "methodology_match": 0.20,
+    "author_relevance": 0.05,
+    "citation_relevance": 0.05
+  },
+  
+  "conferences_of_interest": [
+    {
+      "name": "CVPR",
+      "priority": "high",
+      "specific_tracks": ["main", "workshops"],
+      "years": [2022, 2023, 2024]
+    },
+    {
+      "name": "ICCV",
+      "priority": "high",
+      "specific_tracks": ["all"],
+      "years": [2023]
+    },
+    {
+      "name": "NeurIPS",
+      "priority": "medium",
+      "specific_tracks": ["main"],
+      "years": [2022, 2023]
+    }
+  ],
+  
+  "analysis_prompts": {
+    "paper_relevance": "Analyze this paper's relevance to computer vision. Focus on: 1) Novel architectures or methods, 2) Performance improvements on vision benchmarks, 3) New datasets or evaluation metrics, 4) Real-world applications.",
+    "methodology_extraction": "Extract CV methodologies: model architecture (CNN, Transformer, hybrid), task type (detection, segmentation, classification), datasets used, and performance metrics.",
+    "innovation_assessment": "Assess innovation: Is this advancing SOTA on standard benchmarks? Introducing new architectures? Opening new application areas? How does it compare to recent vision models?"
+  },
+  
+  "thresholds": {
+    "high_relevance": 0.80,
+    "medium_relevance": 0.60,
+    "low_relevance": 0.40,
+    "auto_download": 0.65,
+    "detailed_analysis": 0.70
+  },
+  
+  "output_preferences": {
+    "summary_length": "medium",
+    "include_citations": true,
+    "include_code_links": true,
+    "export_format": ["json", "markdown", "csv"]
+  },
+  
+  "related_profiles": ["multimodal_ai", "3d_vision"],
+  
+  "notes": "Particularly interested in efficient vision models and real-time applications"
+}

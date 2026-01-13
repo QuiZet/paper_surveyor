@@ -1,0 +1,86 @@
+{
+  "profile_id": "unique_profile_identifier",
+  "name": "Profile Name",
+  "description": "Detailed description of the research area and what you're looking for",
+  "created_date": "2024-01-01",
+  "last_modified": "2024-01-01",
+  "active": true,
+  
+  "keywords": {
+    "primary": [
+      "main_keyword_1",
+      "main_keyword_2",
+      "main_keyword_3"
+    ],
+    "secondary": [
+      "related_term_1",
+      "related_term_2",
+      "related_term_3"
+    ],
+    "synonyms": {
+      "main_keyword_1": ["synonym1", "abbreviation1"],
+      "main_keyword_2": ["synonym2", "alternate_spelling"]
+    }
+  },
+  
+  "exclusions": {
+    "keywords": ["exclude_this_term", "not_interested_in_this"],
+    "authors": [],
+    "institutions": [],
+    "notes": "Explain what types of papers to exclude"
+  },
+  
+  "scoring_weights": {
+    "title_match": 0.3,
+    "abstract_match": 0.4,
+    "methodology_match": 0.2,
+    "author_relevance": 0.05,
+    "citation_relevance": 0.05
+  },
+  
+  "conferences_of_interest": [
+    {
+      "name": "NeurIPS",
+      "priority": "high",
+      "specific_tracks": ["main", "workshop_name"],
+      "years": [2021, 2022, 2023]
+    },
+    {
+      "name": "ICML",
+      "priority": "high",
+      "specific_tracks": ["all"],
+      "years": [2022, 2023]
+    },
+    {
+      "name": "ICLR",
+      "priority": "medium",
+      "specific_tracks": ["all"],
+      "years": [2023, 2024]
+    }
+  ],
+  
+  "analysis_prompts": {
+    "paper_relevance": "Custom prompt for analyzing paper relevance to this specific profile",
+    "methodology_extraction": "Custom prompt for extracting methodologies relevant to this profile",
+    "innovation_assessment": "Custom prompt for assessing innovation in this research area"
+  },
+  
+  "thresholds": {
+    "high_relevance": 0.8,
+    "medium_relevance": 0.6,
+    "low_relevance": 0.4,
+    "auto_download": 0.7,
+    "detailed_analysis": 0.75
+  },
+  
+  "output_preferences": {
+    "summary_length": "medium",
+    "include_citations": true,
+    "include_code_links": true,
+    "export_format": ["json", "markdown", "csv"]
+  },
+  
+  "related_profiles": ["other_profile_id_1", "other_profile_id_2"],
+  
+  "notes": "Any additional notes or special instructions for this profile"
+}

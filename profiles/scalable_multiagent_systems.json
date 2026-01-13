@@ -1,0 +1,95 @@
+{
+  "profile_id": "scalable_multiagent_systems",
+  "name": "Scalable Multi-Agent Systems Deployment",
+  "description": "Research on scalable deployment of multi-agent reinforcement learning systems, focusing on dynamic agent population adjustment without retraining, zero-shot generalization to different team sizes, and real-time adaptation to changing agent configurations",
+  "created_date": "2025-01-03",
+  "last_modified": "2025-01-03",
+  "active": true,
+  
+  "keywords": {
+    "primary": [
+      "scalable multi-agent",
+      "multi-agent reinforcement learning",
+      "zero-shot team coordination",
+      "population-invariant policies",
+      "dynamic team size",
+      "agent population adaptation",
+      "scalable MARL"
+    ],
+    "secondary": [
+      "decentralized execution",
+      "communication protocols",
+      "emergent coordination",
+      "transfer learning multi-agent",
+      "heterogeneous teams",
+      "ad-hoc teamwork",
+      "open multi-agent systems",
+      "mean field games",
+      "swarm intelligence",
+      "coalition formation"
+    ],
+    "synonyms": {
+      "multi-agent reinforcement learning": ["MARL", "multi agent RL", "MA-RL"],
+      "reinforcement learning": ["RL", "reinforcement-learning"],
+      "scalable multi-agent": ["scalable MAS", "population-based MARL"],
+      "zero-shot team coordination": ["zero shot coordination", "ZSC"]
+    }
+  },
+  
+  "exclusions": {
+    "keywords": [
+      "single-agent only",
+      "fixed team size only",
+      "supervised learning only",
+      "game theory only",
+      "non-learning agents"
+    ],
+    "authors": [],
+    "institutions": [],
+    "notes": "Exclude papers that only discuss fixed-size multi-agent systems without scalability considerations, or papers that require full retraining for different agent populations"
+  },
+  
+  "scoring_weights": {
+    "title_match": 0.25,
+    "abstract_match": 0.40,
+    "methodology_match": 0.25,
+    "author_relevance": 0.05,
+    "citation_relevance": 0.05
+  },
+  
+  "conferences_of_interest": [
+    {
+      "name": "AAMAS",
+      "priority": "high",
+      "specific_tracks": ["main"],
+      "years": [2025]
+    }
+  ],
+  
+  "analysis_prompts": {
+    "paper_relevance": "Analyze this paper's relevance to scalable multi-agent system deployment. Focus on: 1) Does it address variable team sizes or dynamic agent populations? 2) Does it enable deployment without retraining for different agent counts? 3) Does it handle real-time agent addition/removal? 4) Is there zero-shot generalization to unseen team configurations? 5) Does it use reinforcement learning for multi-agent coordination? Consider applications like wildfire suppression, search and rescue, or other scenarios requiring dynamic team sizes.",
+    
+    "methodology_extraction": "Extract the scalability mechanisms: How does the method handle varying agent numbers? What architectural choices enable population-invariant policies? Does it use attention mechanisms, graph neural networks, mean field approaches, or other techniques for scale-independence? What communication protocols support dynamic teams?",
+    
+    "innovation_assessment": "Assess the innovation in scalable multi-agent deployment: Is this a novel approach to population-based MARL? How does it compare to existing methods like QMIX, QPLEX, or mean field RL? Does it advance zero-shot coordination or ad-hoc teamwork? What are the practical deployment benefits for real-world applications with variable agent counts?"
+  },
+  
+  "thresholds": {
+    "high_relevance": 0.85,
+    "medium_relevance": 0.65,
+    "low_relevance": 0.45,
+    "auto_download": 0.70,
+    "detailed_analysis": 0.75
+  },
+  
+  "output_preferences": {
+    "summary_length": "detailed",
+    "include_citations": true,
+    "include_code_links": true,
+    "export_format": ["json", "markdown", "csv"]
+  },
+  
+  "related_profiles": ["rl_research_2024", "swarm_robotics", "cooperative_ai"],
+  
+  "notes": "Particularly interested in methods that can deploy trained policies to arbitrary team sizes without any fine-tuning, with applications to emergency response scenarios like wildfire suppression where agent counts must adapt in real-time"
+}

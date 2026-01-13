@@ -1,0 +1,93 @@
+{
+  "profile_id": "rl_research_2024",
+  "name": "Reinforcement Learning Research",
+  "description": "Focus on deep reinforcement learning, multi-agent systems, and real-world applications of RL",
+  "created_date": "2024-01-01",
+  "last_modified": "2024-01-01",
+  "active": true,
+  
+  "keywords": {
+    "primary": [
+      "reinforcement learning",
+      "deep reinforcement learning",
+      "multi-agent reinforcement learning",
+      "policy gradient",
+      "Q-learning",
+      "actor-critic"
+    ],
+    "secondary": [
+      "reward shaping",
+      "exploration strategies",
+      "off-policy learning",
+      "model-based RL",
+      "inverse reinforcement learning",
+      "hierarchical RL"
+    ],
+    "synonyms": {
+      "reinforcement learning": ["RL", "reinforcement-learning"],
+      "multi-agent reinforcement learning": ["MARL", "multi agent RL"],
+      "deep reinforcement learning": ["DRL", "deep RL"]
+    }
+  },
+  
+  "exclusions": {
+    "keywords": ["supervised learning only", "pure optimization", "evolutionary algorithms"],
+    "authors": [],
+    "institutions": [],
+    "notes": "Exclude papers that only mention RL in related work without actual RL contributions"
+  },
+  
+  "scoring_weights": {
+    "title_match": 0.25,
+    "abstract_match": 0.35,
+    "methodology_match": 0.25,
+    "author_relevance": 0.05,
+    "citation_relevance": 0.10
+  },
+  
+  "conferences_of_interest": [
+    {
+      "name": "NeurIPS",
+      "priority": "high",
+      "specific_tracks": ["main", "Deep RL Workshop"],
+      "years": [2021, 2022, 2023]
+    },
+    {
+      "name": "ICML",
+      "priority": "high",
+      "specific_tracks": ["all"],
+      "years": [2022, 2023]
+    },
+    {
+      "name": "ICLR",
+      "priority": "high",
+      "specific_tracks": ["all"],
+      "years": [2023, 2024]
+    }
+  ],
+  
+  "analysis_prompts": {
+    "paper_relevance": "Analyze this paper's relevance to reinforcement learning research. Focus on: 1) Novel RL algorithms or improvements, 2) Real-world applications, 3) Theoretical contributions to RL, 4) Multi-agent aspects if present.",
+    "methodology_extraction": "Extract the RL methodologies used: algorithm type (value-based, policy-based, actor-critic), exploration strategy, reward design, environment details, and evaluation metrics.",
+    "innovation_assessment": "Assess the innovation: Is this a novel algorithm, an improvement of existing methods, a new application domain, or a theoretical contribution? How does it compare to current SOTA in RL?"
+  },
+  
+  "thresholds": {
+    "high_relevance": 0.85,
+    "medium_relevance": 0.65,
+    "low_relevance": 0.45,
+    "auto_download": 0.70,
+    "detailed_analysis": 0.75
+  },
+  
+  "output_preferences": {
+    "summary_length": "detailed",
+    "include_citations": true,
+    "include_code_links": true,
+    "export_format": ["json", "markdown"]
+  },
+  
+  "related_profiles": ["robotics_ai", "game_ai"],
+  
+  "notes": "Particularly interested in sample-efficient RL and sim-to-real transfer"
+}

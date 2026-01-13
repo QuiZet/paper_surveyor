@@ -1,0 +1,25 @@
+# Core dependencies for Phase 2
+python-dotenv
+requests
+httpx
+aiohttp
+
+# Web scraping
+beautifulsoup4
+lxml
+
+# PDF processing
+PyPDF2
+pdfplumber
+
+# Data processing
+pandas
+numpy
+
+# Utilities
+tqdm
+rich
+click
+
+# For profile validation
+jsonschema
